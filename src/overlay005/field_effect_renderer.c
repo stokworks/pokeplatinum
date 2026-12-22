@@ -13,7 +13,6 @@
 #include "overlay005/ov5_021F1CC8.h"
 #include "overlay005/ov5_021F23D0.h"
 #include "overlay005/ov5_021F2850.h"
-#include "overlay005/ov5_021F2A7C.h"
 #include "overlay005/ov5_021F2BD0.h"
 #include "overlay005/ov5_021F2D20.h"
 #include "overlay005/ov5_021F3284.h"
@@ -36,6 +35,7 @@
 #include "overlay005/ov5_021F5A10.h"
 #include "overlay005/ov5_021F600C.h"
 #include "overlay005/ov5_021F61BC.h"
+#include "overlay005/ripple_renderer.h"
 #include "overlay005/surf_mount_renderer.h"
 #include "overlay005/veilstone_gym_object_renderer.h"
 
@@ -57,7 +57,7 @@ const FieldEffectRendererFuncs sFieldEffectRendererHandlers[FIELD_EFFECT_RENDERE
     { FIELD_EFFECT_RENDERER_0E, ov5_021F61BC, ov5_021F61D8 },
     { FIELD_EFFECT_RENDERER_SURF_MOUNT, SurfMountRenderer_New, SurfMountRenderer_Free },
     { FIELD_EFFECT_RENDERER_10, ov5_021F2850, ov5_021F2864 },
-    { FIELD_EFFECT_RENDERER_11, ov5_021F2A7C, ov5_021F2A98 },
+    { FIELD_EFFECT_RENDERER_RIPPLE, RippleRenderer_New, RippleRenderer_Free },
     { FIELD_EFFECT_RENDERER_12, ov5_021F2BD0, ov5_021F2BEC },
     { FIELD_EFFECT_RENDERER_13, ov5_021F2D20, ov5_021F2D3C },
     { FIELD_EFFECT_RENDERER_14, ov5_021F5A10, ov5_021F5A24 },
@@ -87,7 +87,7 @@ const u32 sDefaultFieldEffectRenderers[FIELD_EFFECT_RENDERER_COUNT + 1] = {
     FIELD_EFFECT_RENDERER_10,
     FIELD_EFFECT_RENDERER_1A,
     FIELD_EFFECT_RENDERER_0D,
-    FIELD_EFFECT_RENDERER_11,
+    FIELD_EFFECT_RENDERER_RIPPLE,
     FIELD_EFFECT_RENDERER_12,
     FIELD_EFFECT_RENDERER_13,
     FIELD_EFFECT_RENDERER_14,

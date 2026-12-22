@@ -15,13 +15,13 @@
 #include "overlay005/ov5_021F134C.h"
 #include "overlay005/ov5_021F17B8.h"
 #include "overlay005/ov5_021F1CC8.h"
-#include "overlay005/ov5_021F2A7C.h"
 #include "overlay005/ov5_021F2BD0.h"
 #include "overlay005/ov5_021F2D20.h"
 #include "overlay005/ov5_021F3284.h"
 #include "overlay005/ov5_021F348C.h"
 #include "overlay005/ov5_021F37A8.h"
 #include "overlay005/ov5_021F3A50.h"
+#include "overlay005/ripple_renderer.h"
 
 #include "map_object.h"
 #include "map_tile_behavior.h"
@@ -484,14 +484,14 @@ static void sub_02063C48(MapObject *mapObj, u8 currTileBehavior, u8 prevTileBeha
 static void sub_02063C60(MapObject *mapObj, u8 currTileBehavior, u8 prevTileBehavior, const ObjectEventGfxRenderDetailsEntry *renderDetails)
 {
     if (TileBehavior_IsPuddle(prevTileBehavior) == TRUE) {
-        ov5_021F2AE4(mapObj, MapObject_GetXPrev(mapObj), MapObject_GetYPrev(mapObj), MapObject_GetZPrev(mapObj));
+        RippleRenderer_CreateRipple(mapObj, MapObject_GetXPrev(mapObj), MapObject_GetYPrev(mapObj), MapObject_GetZPrev(mapObj));
     }
 }
 
 static void sub_02063C94(MapObject *mapObj, u8 currTileBehavior, u8 prevTileBehavior, const ObjectEventGfxRenderDetailsEntry *renderDetails)
 {
     if (TileBehavior_IsPuddle(currTileBehavior) == TRUE) {
-        ov5_021F2AE4(mapObj, MapObject_GetX(mapObj), MapObject_GetY(mapObj), MapObject_GetZ(mapObj));
+        RippleRenderer_CreateRipple(mapObj, MapObject_GetX(mapObj), MapObject_GetY(mapObj), MapObject_GetZ(mapObj));
     }
 }
 

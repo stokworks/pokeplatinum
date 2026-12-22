@@ -524,7 +524,7 @@ Overlay overlay5
 	Object src/overlay005/ov5_021F23D0.c
 	Object src/overlay005/surf_mount_renderer.c
 	Object src/overlay005/ov5_021F2850.c
-	Object src/overlay005/ov5_021F2A7C.c
+	Object src/overlay005/ripple_renderer.c
 	Object src/overlay005/ov5_021F2BD0.c
 	Object src/overlay005/ov5_021F2D20.c
 	Object src/overlay005/ov5_021F3284.c
