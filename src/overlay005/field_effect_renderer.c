@@ -6,6 +6,7 @@
 #include "constants/field/field_effect_renderer.h"
 
 #include "overlay005/berry_patch_effects.h"
+#include "overlay005/buried_sphere_sparkle_renderer.h"
 #include "overlay005/dist_world_surf_mount_renderer.h"
 #include "overlay005/ov5_021F10E8.h"
 #include "overlay005/ov5_021F134C.h"
@@ -29,7 +30,6 @@
 #include "overlay005/ov5_021F5284.h"
 #include "overlay005/ov5_021F5428.h"
 #include "overlay005/ov5_021F55CC.h"
-#include "overlay005/ov5_021F575C.h"
 #include "overlay005/ov5_021F5894.h"
 #include "overlay005/ov5_021F5A10.h"
 #include "overlay005/ov5_021F600C.h"
@@ -49,7 +49,7 @@ const FieldEffectRendererFuncs sFieldEffectRendererHandlers[FIELD_EFFECT_RENDERE
     { FIELD_EFFECT_RENDERER_06, ov5_021F5284, ov5_021F52A0 },
     { FIELD_EFFECT_RENDERER_07, ov5_021F5428, ov5_021F5444 },
     { FIELD_EFFECT_RENDERER_08, ov5_021F55CC, ov5_021F55E8 },
-    { FIELD_EFFECT_RENDERER_09, ov5_021F575C, ov5_021F5778 },
+    { FIELD_EFFECT_RENDERER_BURIED_SPHERE_SPARKLE, BuriedSphereSparkleRenderer_New, BuriedSphereSparkleRenderer_Free },
     { FIELD_EFFECT_RENDERER_0A, ov5_021F5894, ov5_021F58B0 },
     { FIELD_EFFECT_RENDERER_0B, ov5_021F1CC8, ov5_021F1CE8 },
     { FIELD_EFFECT_RENDERER_BERRY_PATCH, BerryPatchGraphicsManager_New, BerryPatchGraphicsManager_Free },
@@ -112,7 +112,7 @@ const u32 sUndergroundFieldEffectRenderers[FIELD_EFFECT_RENDERER_COUNT + 1] = {
     FIELD_EFFECT_RENDERER_07,
     FIELD_EFFECT_RENDERER_0E,
     FIELD_EFFECT_RENDERER_08,
-    FIELD_EFFECT_RENDERER_09,
+    FIELD_EFFECT_RENDERER_BURIED_SPHERE_SPARKLE,
     FIELD_EFFECT_RENDERER_0A,
     FIELD_EFFECT_RENDERER_14,
     FIELD_EFFECT_RENDERER_INVALID

@@ -543,7 +543,7 @@ Overlay overlay5
 	Object src/overlay005/ov5_021F5284.c
 	Object src/overlay005/ov5_021F5428.c
 	Object src/overlay005/ov5_021F55CC.c
-	Object src/overlay005/ov5_021F575C.c
+	Object src/overlay005/buried_sphere_sparkle_renderer.c
 	Object src/overlay005/ov5_021F5894.c
 	Object src/overlay005/ov5_021F5A10.c
 	Object src/overlay005/ov5_021F600C.c
