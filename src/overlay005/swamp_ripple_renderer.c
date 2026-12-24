@@ -76,7 +76,7 @@ void SwampRippleRenderer_CreateRipple(MapObject *mapObj, int x, int y, int z)
     VecFx32 ripplePos;
     VecFx32_SetPosFromMapCoords(x, z, &ripplePos);
 
-    ripplePos.z += (y << 3);
+    ripplePos.z += y << 3;
     ripplePos.y = ((MapObject_GetYPrev(mapObj) << 3) * FX32_ONE) + (-FX32_ONE * 8);
 
     int taskPriority = MapObject_CalculateTaskPriority(mapObj, 2);
