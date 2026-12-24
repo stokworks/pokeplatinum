@@ -15,13 +15,13 @@
 #include "overlay005/ov5_021F134C.h"
 #include "overlay005/ov5_021F17B8.h"
 #include "overlay005/ov5_021F1CC8.h"
-#include "overlay005/ov5_021F2BD0.h"
 #include "overlay005/ov5_021F2D20.h"
 #include "overlay005/ov5_021F3284.h"
 #include "overlay005/ov5_021F348C.h"
 #include "overlay005/ov5_021F37A8.h"
 #include "overlay005/ov5_021F3A50.h"
 #include "overlay005/ripple_renderer.h"
+#include "overlay005/swamp_ripple_renderer.h"
 
 #include "map_object.h"
 #include "map_tile_behavior.h"
@@ -498,14 +498,14 @@ static void sub_02063C94(MapObject *mapObj, u8 currTileBehavior, u8 prevTileBeha
 static void sub_02063CC8(MapObject *mapObj, u8 currTileBehavior, u8 prevTileBehavior, const ObjectEventGfxRenderDetailsEntry *renderDetails)
 {
     if (TileBehavior_IsMud(prevTileBehavior) == TRUE) {
-        ov5_021F2C38(mapObj, MapObject_GetXPrev(mapObj), MapObject_GetYPrev(mapObj), MapObject_GetZPrev(mapObj));
+        SwampRippleRenderer_CreateRipple(mapObj, MapObject_GetXPrev(mapObj), MapObject_GetYPrev(mapObj), MapObject_GetZPrev(mapObj));
     }
 }
 
 static void sub_02063CFC(MapObject *mapObj, u8 currTileBehavior, u8 prevTileBehavior, const ObjectEventGfxRenderDetailsEntry *renderDetails)
 {
     if (TileBehavior_IsMud(currTileBehavior) == TRUE) {
-        ov5_021F2C38(mapObj, MapObject_GetX(mapObj), MapObject_GetY(mapObj), MapObject_GetZ(mapObj));
+        SwampRippleRenderer_CreateRipple(mapObj, MapObject_GetX(mapObj), MapObject_GetY(mapObj), MapObject_GetZ(mapObj));
     }
 }
 
